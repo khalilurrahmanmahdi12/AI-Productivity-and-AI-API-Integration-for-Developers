@@ -19,8 +19,7 @@ Aplikasi ini memberikan kendali penuh kepada pengembang untuk mengonfigurasi par
 - 📜 **Sertifikat Kompetensi Hacktiv8**: https://students.hacktiv8.com/certificates/c2c97ee5-03d5-4c03-b600-60b41d7c123e
 - 💻 **Local Host**: `http://localhost:3000` (atau `http://localhost:5173`)
 - 📁 **Repository**: [https://github.com/khalilurrahmanmahdi12/AI-Productivity-and-AI-API-Integration-for-Developers](https://github.com/khalilurrahmanmahdi12/AI-Productivity-and-AI-API-Integration-for-Developers)
-- 💼 **Portofolio**: [https://khalildev.web.id/](https://khalildev.web.id/)
-
+- 💼 **Portofolio**: https://www.khalilportofolio.web.id/
 ---
 
 ## ✨ Fitur Utama
@@ -179,7 +178,7 @@ Hacktiv8 Certified: *AI Productivity and AI API Integration for Developers*
 
 - 📜 **Sertifikat Kelulusan**: [students.hacktiv8.com/certificates/c2c97ee5-03d5-4c03-b600-60b41d7c123e](https://students.hacktiv8.com/certificates/c2c97ee5-03d5-4c03-b600-60b41d7c123e)
 - 🔗 **GitHub**: [github.com/khalilurrahmanmahdi12](https://github.com/khalilurrahmanmahdi12)
-- 💼 **Portofolio**: [https://khalildev.web.id/](https://khalildev.web.id/)
+- 💼 **Portofolio**: https://www.khalilportofolio.web.id/
 - 📁 **Project Repository**: [AI-Productivity-and-AI-API-Integration-for-Developers](https://github.com/khalilurrahmanmahdi12/AI-Productivity-and-AI-API-Integration-for-Developers)
 
 ---
